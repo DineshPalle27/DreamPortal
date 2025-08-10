@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-10T13:40:23 IST" name="Default suite" finished-at="2025-08-10T13:40:30 IST" duration-ms="7939">
+    <groups>
+    </groups>
+    <test started-at="2025-08-10T13:40:23 IST" name="Default test" finished-at="2025-08-10T13:40:30 IST" duration-ms="7939">
+      <class name="tests.DreamPortalTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DreamPortalTest@639c2c1d]" started-at="2025-08-10T13:40:23 IST" name="setUp" finished-at="2025-08-10T13:40:25 IST" duration-ms="2253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyMainContent()[pri:1, instance:tests.DreamPortalTest@639c2c1d]" started-at="2025-08-10T13:40:25 IST" name="verifyMainContent" finished-at="2025-08-10T13:40:29 IST" duration-ms="3725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainContent -->
+        <test-method signature="openWindows()[pri:2, instance:tests.DreamPortalTest@639c2c1d]" started-at="2025-08-10T13:40:29 IST" name="openWindows" finished-at="2025-08-10T13:40:29 IST" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWindows -->
+        <test-method signature="verifyDreamsDiary()[pri:3, instance:tests.DreamPortalTest@639c2c1d]" started-at="2025-08-10T13:40:29 IST" name="verifyDreamsDiary" finished-at="2025-08-10T13:40:30 IST" duration-ms="544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDreamsDiary -->
+        <test-method signature="verifyDreamsTotalAndRecurring()[pri:4, instance:tests.DreamPortalTest@639c2c1d]" started-at="2025-08-10T13:40:30 IST" name="verifyDreamsTotalAndRecurring" finished-at="2025-08-10T13:40:30 IST" duration-ms="431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDreamsTotalAndRecurring -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DreamPortalTest@639c2c1d]" started-at="2025-08-10T13:40:30 IST" name="tearDown" finished-at="2025-08-10T13:40:30 IST" duration-ms="356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DreamPortalTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
